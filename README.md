@@ -39,3 +39,4 @@ Run locally: `python3 -m http.server` in this folder.
 4. Redeploy. Check https://khotwa-ielts.pages.dev/api/health shows `"db":true,"ai":true`.
 
 Auto-deploy: every push to main is deployed to Cloudflare Pages (khotwa-ielts) by .github/workflows/deploy.yml.
+
