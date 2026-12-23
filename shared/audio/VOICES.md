@@ -14,11 +14,15 @@ Generated with Piper (https://github.com/rhasspy/piper) voices from https://hugg
 ## Dataset
 
 * URL: https://github.com/MycroftAI/mimic3-voices/blob/master/voices/en_UK/apope_low
-* License: See URL
+* License: All rights reserved ("Copyright 2022 Mycroft AI, All Rights Reserved" in the voice's LICENSE file). **Not licensed for commercial use.**
 
 ## Training
 
-Finetuned from U.S. English lessac voice (medium quality).
+Finetuned from the rdh base model (medium quality; nl_BE, one Flemish speaker, CC0), with MRD and SDP.
+
+Default inference settings are noise_scale 0.5 and noise_w 0.333.
+
+Requires Piper 1.5 or higher.
 
 ## en_GB-cori-medium
 
